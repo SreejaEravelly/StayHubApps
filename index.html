@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Host.stayhub.sa</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="style.css" rel="stylesheet" />
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-[#f8f3ff] font-sans transition-all duration-300 ease-in-out">
+
+    
+    <!-- Left Section -->
+    <div class="w-full md:w-1/2 lg:w-3/5 h-auto md:h-[calc(100vh-40px)] text-white flex flex-col justify-center items-center relative p-10 md:p-14 overflow-hidden polygon-shape-left rounded-3xl mt-5 mb-5 ml-5">
+
+
+      <!-- background faded icons -->
+      <img src="icon1.png" class="absolute top-10 left-10 opacity-10 w-10 h-10" alt="icon1" />
+      <img src="icon2.png" class="absolute bottom-6 left-10 opacity-10 w-9 h-9" alt="icon2" />
+      <img src="icon3.png" class="absolute top-7 right-14 opacity-10 w-9 h-9"  alt="icon3" />
+      <img src="icon4.png" class="absolute top-15 right-14 opacity-10 w-9 h-9" alt="icon4" />
+      <img src="icon5.png" class="absolute center-15 left-10 opacity-10 w-9 h-9" alt="icon5" />
+      <img src="icon6.png" class="absolute bottom-10 right-13 opacity-10 w-9 h-9" alt="icon6" />
+
+      <!-- Carousel Slides -->
+      <div class="relative z-10 w-full md:w-[370px] md:h[550px] flex flex-col items-center justify-center space-y-4">
+
+        <!-- Slide 1 -->
+        <div class="slide flex flex-col items-center text-center space-y-3">
+          <img src="slide1.jpg" alt="slide1" class="w-24 h-24 md:w-28 md:h-28 object-contain">
+          <h3 class="font-semibold text-[22px] md:text-[26px] leading-[30px] md:leading-[34px]">
+            Your Hosting Journey Starts Today
+          </h3>
+          <p class="max-w-[560px] text-[15px] md:text-[16px] leading-[24px]">
+            With just a few simple steps, open your doors to the world and share your space with guests from everywhere.
+          </p>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide flex flex-col items-center text-center space-y-3">
+          <img src="slide2.jpg" alt="slide2" class="w-24 h-24 md:w-28 md:h-28 object-contain">
+          <h3 class="font-semibold text-[22px] md:text-[26px] leading-[30px] md:leading-[34px]">
+            Manage Guests Effortlessly
+          </h3>
+          <p class="max-w-[560px] text-[15px] md:text-[16px] leading-[24px]">
+            Track arrivals and departures in real time. Save time and make hosting easy.
+          </p>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide flex flex-col items-center text-center space-y-3">
+          <img src="slide3.jpg" alt="slide3" class="w-24 h-24 md:w-28 md:h-28 object-contain">
+          <h3 class="font-semibold text-[22px] md:text-[26px] leading-[30px] md:leading-[34px]">
+            Simplify Your Hosting Experience
+          </h3>
+          <p class="max-w-[560px] text-[15px] md:text-[16px] leading-[24px]">
+            Manage listings, guests, and bookings from one simple dashboard.
+          </p>
+        </div>
+
+        <!-- Dots -->
+        <div class="flex space-x-3 mt-7 justify-center">
+          <span class="dot w-[11px] h-[11px] rounded-full border cursor-pointer transition-all duration-300 border-[#5138E0]" data-index="0"></span>
+          <span class="dot w-[11px] h-[11px] rounded-full border cursor-pointer transition-all duration-300 border-[#5138E0]" data-index="1"></span>
+          <span class="dot w-[11px] h-[11px] rounded-full border cursor-pointer transition-all duration-300 border-[#5138E0]" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="w-1/2 flex flex-col justify-center items-center px-24">
+
+      <h3 class="text-2xl text-purple-600 mb-4 font-semibold">Welcome to</h3>
+      <h1 class="text-5xl font-bold flex items-center mb-8">
+        <img src="StayhubLogo.svg" alt="StayHub" class="w-56" />
+      </h1>
+
+      <!-- Toggle Buttons -->
+      <div class="flex bg-gray-200 rounded-full mb-8 w-96 overflow-hidden shadow-sm">
+        <button id="hostBtn" class="flex-1 py-4 text-lg font-semibold text-white bg-[#00aaff] transition-all duration-300">Host</button>
+        <button id="invitedBtn" class="flex-1 py-4 text-lg font-semibold text-gray-600 transition-all duration-300">Invited User</button>
+      </div>
+
+      <!-- Host Form -->
+      <div id="hostForm" class="w-full max-w-xs transition-all duration-300">
+        <label for="hostPhone" class="text-gray-700 text-base font-medium">Phone No.</label>
+        <div class="flex items-center border-b-2 border-gray-400 focus-within:border-[#00aaff] mt-2">
+          <span class="text-gray-800 pr-3 text-lg font-semibold">+966</span>
+          <input 
+            type="number"
+            id="hostPhone"
+            maxlength="9"
+            pattern="[0-9]*"
+            inputmode="numeric"
+            placeholder="5xxxxxxxx"
+            class="w-full bg-transparent focus:outline-none py-3 text-lg text-gray-700"> 
+        </div>
+        <small id="hostError" class="text-red-500 text-sm hidden mt-1">Only numbers are allowed</small>
+      </div>
+
+
+    <!-- Invited User Form -->
+      <div id="invitedForm" class="hidden w-full max-w-md transition-all duration-300">
+        <label for="invitedPhone" class="text-gray-700 text-base font-medium">Phone No.</label>
+        <div class="flex items-center border-b-2 border-gray-400 focus-within:border-[#00aaff] mt-2 relative">
+        <!-- Default country code button -->
+    <button id="openCountryPopup" type="button"
+      class="bg-gray-100 px-4 py-2 rounded flex items-center text-gray-800 text-lg font-medium mr-2">
+      <span>+91</span>
+      <svg class="w-4 h-4 ml-2 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg>
+    </button>
+
+    <input type="text" id="invitedPhone" maxlength="10" placeholder="5xxxxxxxxx"
+      class="w-full bg-transparent focus:outline-none py-3 text-lg text-gray-700">
+  </div>
+</div>
+
+<!-- Country Popup (Bottom Center) -->
+<div id="countryPopup" class="fixed bottom-0 left-1/2 transform -translate-x-1/2 hidden bg-white rounded-t-xl shadow-lg z-50 w-96 max-h-[50vh]">
+  <div class="p-4 border-b border-gray-200 flex justify-between items-center">
+    <h3 class="text-lg font-medium">Pick Your Country Code</h3>
+    <button id="closeCountryPopup" class="text-gray-500 text-xl">&times;</button>
+  </div>
+
+  <input type="text" id="countrySearch" placeholder="Search country Name or Code" class="w-full p-2 border-b border-gray-200 focus:outline-none">
+
+  <ul id="countryList" class="overflow-y-auto max-h-[calc(50vh-80px)]">
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+966">+966&nbsp;&nbsp;&nbsp;SA-Saudi Arabia</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+91">+91&nbsp;&nbsp;&nbsp;IN-India</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+1">+1&nbsp;&nbsp;&nbsp;US-United States</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+44">+44&nbsp;&nbsp;&nbsp;UK-United Kingdom</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+971">+971&nbsp;&nbsp;&nbsp;AE-United Arab Emirates</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+61">+61&nbsp;&nbsp;&nbsp;AU-Australia</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+81">+81&nbsp;&nbsp;&nbsp;JP-Japan</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+49">+49&nbsp;&nbsp;&nbsp;DE-Germany</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+33">+33&nbsp;&nbsp;&nbsp;FR-France</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+39">+39&nbsp;&nbsp;&nbsp;IT-Italy</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+55">+55&nbsp;&nbsp;&nbsp;BR-Brazil</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+27">+27&nbsp;&nbsp;&nbsp;ZA-South Africa</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+82">+82&nbsp;&nbsp;&nbsp;KR-South Korea</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+7">+7&nbsp;&nbsp;&nbsp;RU-Russia</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+86">+86&nbsp;&nbsp;&nbsp;CN-China</li>
+    <li class="px-4 py-2 hover:bg-gray-100 cursor-pointer" data-code="+34">+34&nbsp;&nbsp;&nbsp;ES-Spain</li>
+  </ul>
+</div>
+
+      
+
+      <!-- Bottom Button -->
+      <div class="w-full max-w-md mt-16">
+        <button
+          class="bg-[#00aaff] hover:bg-[#0090dd] text-white w-full py-4 rounded-full font-semibold text-xl transition-all duration-300 shadow-md">
+          Next
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
